@@ -21,9 +21,3 @@ O projeto consiste em uma API REST que permite o controle de entradas e saídas 
 * **E entre outros**
 
 ---
-
-## ⚙️ Como Executar o Projeto
-
-1. **Clone o repositório:**
-   ```bash
-   git clone [https://github.com/seu-usuario/nikel-express.git](https://github.com/seu-usuario/nikel-express.git)
